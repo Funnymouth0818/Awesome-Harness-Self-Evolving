@@ -111,6 +111,8 @@ A robust loop usually needs three kinds of observability:
 - [HarnessBridge: Learnable Bidirectional Controller for LLM Agent Harness](https://arxiv.org/pdf/2606.12882) - Learns a bidirectional interface controller: observation projection filters what reaches the model, and action projection decides what reaches the environment.
 - [HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry](https://arxiv.org/pdf/2606.14249) - Treats the harness as a first-class composable object with typed primitives, trace-driven evolution, variant isolation, and harness-model co-evolution.
 
+- [Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report](https://arxiv.org/abs/2608.15763) - Studies training agents to use changing Skills, tools, prompts, and Hooks, with frozen-weight evaluation of developer-reviewed harness edits in live commerce. Tags: `co-evolution`, `evaluation`, `tools`, `runtime`.
+
 ## Engineering Notes and Blogs
 
 - [Agent Harness Engineering](https://addyosmani.com/blog/agent-harness-engineering/) - A practical taxonomy of harness pieces: filesystem, Git, bash, sandboxes, memory, search, compaction, verification, hooks, and tool choice.
