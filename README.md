@@ -110,6 +110,7 @@ A robust loop usually needs three kinds of observability:
 - [Retrospective Harness Optimization: Improving LLM Agents via Self-Preference over Trajectory Rollouts](https://arxiv.org/pdf/2606.05922) - RHO optimizes harnesses from unlabeled past trajectories using coreset selection, group rollout, self-validation, self-consistency, and pairwise self-preference.
 - [HarnessBridge: Learnable Bidirectional Controller for LLM Agent Harness](https://arxiv.org/pdf/2606.12882) - Learns a bidirectional interface controller: observation projection filters what reaches the model, and action projection decides what reaches the environment.
 - [HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry](https://arxiv.org/pdf/2606.14249) - Treats the harness as a first-class composable object with typed primitives, trace-driven evolution, variant isolation, and harness-model co-evolution.
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) - MixUA distills user-agent trajectories into lessons and stores each one for a user-agent pair, a user, an agent, or everyone, based on who benefits and what it may disclose. Tags: `memory`.
 
 ## Engineering Notes and Blogs
 
